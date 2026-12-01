@@ -92,6 +92,12 @@ export const DOCS_NAVIGATION: DocsNavGroup[] = [
         href: "/docs/ai-agent-skill",
         description: "Use the stable skill with verified FSD CLI workflows.",
       },
+      {
+        label: "MCP server",
+        href: "/docs/mcp",
+        description:
+          "Serve project inspection over MCP with fsd mcp: check and explain for AI clients.",
+      },
     ],
   },
   {
