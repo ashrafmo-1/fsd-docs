@@ -11,7 +11,8 @@ export const metadata: Metadata = docsPageMetadata({
   path: "/docs/cli-reference",
 });
 
-// Mirrors `fsd --help` and bin/generator.mjs in CLI 2.8.0.
+// Mirrors `fsd --help` and bin/generator.mjs in CLI 2.8.0. The mcp row
+// documents the unreleased 2.9.0 command.
 const REFERENCE_VERSION = "2.8.0";
 
 type Row = [flag: string, values: string, description: string];
@@ -43,6 +44,11 @@ const COMMANDS: Row[] = [
     "history",
     "--limit <n> (default 50)",
     "Count changed-file touches by FSD layer and show a commit timeline. App/shared segments are excluded from slice ranking.",
+  ],
+  [
+    "mcp",
+    "",
+    "Start a minimal MCP server over stdio with two tools: check and explain. New in the upcoming 2.9.0 release.",
   ],
   [
     "upgrade",
@@ -257,6 +263,7 @@ fsd <check|doctor> [--architecture]
 fsd config
 fsd explain [--tour] [--force]
 fsd history [--limit <n>]
+fsd mcp
 fsd upgrade [--dry-run] [--check] [--yes] [--no-install] [--allow-dirty]`}
         />
         <p className="text-base leading-relaxed text-body">
@@ -271,6 +278,14 @@ npx create-fsd-architecture@latest -g shared <ui|api> [components...]`}
       </section>
 
       <ReferenceTable id="commands" title="Commands" rows={COMMANDS} />
+      <p className="mt-4 text-sm text-body-muted">
+        <code>fsd mcp</code> serves project inspection to AI clients over MCP.
+        See the{" "}
+        <Link href="/docs/mcp" className="text-brand-coral underline">
+          MCP server guide
+        </Link>
+        .
+      </p>
       <ReferenceTable
         id="generator-types"
         title="Generator types"

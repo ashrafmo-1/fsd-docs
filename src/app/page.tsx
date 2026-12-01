@@ -4,6 +4,7 @@ import { CtaBand } from "@/components/landing/cta-band";
 import { Explore } from "@/components/landing/explore";
 import { Footer } from "@/components/landing/footer";
 import { Hero } from "@/components/landing/hero";
+import { McpServer } from "@/components/landing/mcp-server";
 import { Navigation } from "@/components/landing/navigation";
 import { OurTeam } from "@/components/landing/our-team";
 import { ProductStory } from "@/components/landing/product-story";
@@ -41,6 +42,7 @@ export default function Home() {
         <ProjectStats />
         <ProductStory />
         <Explore />
+        <McpServer />
         <OurTeam />
         <CtaBand />
       </main>
